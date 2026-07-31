@@ -1,47 +1,32 @@
 ```
-# Dependencies
+# Compressed files
+*.zip
+
+# Gradle
 .gradle/
-node_modules/
-
-# Build artifacts
 build/
-dist/
 target/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+node_modules/
 venv/
 .venv/
-.env
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.nar
-*.hprof
-hs_err_pid*
-
-# Generated files
-.META-INF/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 ```
